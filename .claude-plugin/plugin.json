@@ -1,0 +1,7 @@
+{
+  "name": "yunsur-skills",
+  "skills": [
+    "./skills/engineering/commit",
+    "./skills/engineering/tweak"
+  ]
+}
